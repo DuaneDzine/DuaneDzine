@@ -1,6 +1,6 @@
 # Duane Johnson (DuaneDzine)
 
-**Anesthesia Technician (Cer.A.T.T.) at City of Hope by day — self-taught AI/software developer the rest of the time.**
+**Anesthesia Technologist (Cer.A.T.T.) at City of Hope by day — self-taught AI/software developer the rest of the time.**
 US military veteran, based in California. I work where clinical workflow meets software:
 I build AI agent systems, local-first LLM tooling, and study technology for anesthesia techs.
 
@@ -24,7 +24,7 @@ I build AI agent systems, local-first LLM tooling, and study technology for anes
 
 ## Background
 
-- **Clinical:** Certified Anesthesia Technician (ASATT Cer.A.T.T.) at City of Hope.
+- **Clinical:** Certified Anesthesia Technologist (ASATT Cer.A.T.T.) at City of Hope.
   I also do SEIU-UHW wage and contract research for anesthesia techs and allied staff.
 - **School:** Returning to finish my nursing degree (started in Azusa Pacific's
   2+2 program; back via community college — applied to Pasadena City College,
